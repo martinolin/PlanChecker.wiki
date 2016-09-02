@@ -12,7 +12,7 @@ If you your plans are named in a fashion like "P1_1 mam sin" (where P1_1 is a pr
 
 
 # Run script
-You must have a plan selected and active (drag it out) in eclipse, go to tools, scripts, selected this script and press run. You can select what protocol (template) to use in the upper left corner.
+You must have a plan selected and active (drag it out) in eclipse, go to tools, scripts, select this script and press run. You can select what protocol (template) to use in the upper left corner.
 
 If you continue with the example of the protocol "mam sin" (as we created from "adminsite") you should now be able to evaluate plans according to this newly created protocol. If your selected plan is named mam sin (or P1_1 mam sin and you removes a prefix of 4) and have a planed dose per fraction of 2.67 Gy for 15 fractions it should now be automatically selected by the script or the application and if you have a structure called body it should have been evaluated. If you don't have this structure in the plan click on "body" in the grid and tell the script what structure in your plan "body" represents.
 
